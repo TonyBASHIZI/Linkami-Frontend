@@ -1,0 +1,39 @@
+:root {
+  --bg-primary: #0D0B1F;
+  --bg-secondary: #16132E;
+  --bg-card: #1E1A3A;
+  --border: #2A2550;
+  --border-strong: #3D3870;
+  --text-primary: #FFFFFF;
+  --text-secondary: #A89EC9;
+  --text-muted: #6B5F9E;
+  --purple: #7B5CF5;
+  --purple-light: #9B7FF7;
+  --purple-dark: #5A3ED4;
+  --pink: #F0547A;
+  --orange: #F9A94B;
+  --gradient-primary: linear-gradient(135deg, #7B5CF5, #4F8EF7);
+  --gradient-secondary: linear-gradient(135deg, #F0547A, #F9A94B);
+  --gradient-bg: linear-gradient(135deg, #0D0B1F 0%, #160D2E 100%);
+  --online: #22c55e;
+  --error: #ef4444;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--purple); }
+
+input, textarea, select, button { font-family: inherit; }
+
+a { color: var(--purple-light); text-decoration: none; }
